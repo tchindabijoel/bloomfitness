@@ -25,7 +25,7 @@ ul {
 
 }
 body{
-    background-image: url('../photos/Pilates\ Birthday\ Party.jpg');
+    background-image: url('../photos/The\ complete\ creatine\ guide\ for\ fitness\ fanatics.jpg');
     background-repeat: no-repeat; 
     background-size:cover;
     background-position:center;
@@ -41,6 +41,7 @@ body{
     flex-wrap: wrap;
     height: 500px;
     padding: 20px;
+    color: maroon;
 
 }
 .main1 div.content{
@@ -74,7 +75,8 @@ img {
     display: flex;
     font-size: 1.5rem;
     gap: 20px;
-    padding: 10px;
+    padding: 10px; 
+    color: maroon;
     
 }
 .ex {
@@ -92,6 +94,18 @@ flex: 1;
     font-style: italic;
     font-size: 1.5rem;
     background-color: lightpink;
+}
+
+h1{
+    text-align: center;
+    font-style: italic;
+    margin: 10px;
+}
+
+footer{
+    text-align: center;
+    font-style: italic;
+
 }
 @media (min-width: 48rem) { 
   .as,.cls,.ex,.head,.cta,.link1,.main1,.photo1,.sec1,.sec2 {

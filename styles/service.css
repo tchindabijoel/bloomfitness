@@ -1,0 +1,7 @@
+ul {
+    text-align: center;
+    gap: 25px;
+    background-color: rosybrown;
+    list-style: none;
+    display: flex;
+}
