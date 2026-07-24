@@ -93,3 +93,15 @@ flex: 1;
     font-size: 1.5rem;
     background-color: lightpink;
 }
+@media (min-width: 48rem) { 
+  .as,.cls,.ex,.head,.cta,.link1,.main1,.photo1,.sec1,.sec2 {
+    flex-direction: row; /* Switch to horizontal layout */
+    gap: 1.5rem;
+  }
+}
+@media (min-width: 64rem) { 
+  body {
+    max-width: 1200px;
+    margin: 0 auto; 
+  }
+}
