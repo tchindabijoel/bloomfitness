@@ -1,0 +1,23 @@
+.conteneur-image-texte{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    background-color:hotpink;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 800px;
+    margin: 20px auto;
+    flex-direction: row;
+}
+.txte-droit{
+    flex: 1;
+    text-align: left;
+    color: rgba(157, 192, 163, 0.432);
+    
+}
+.conteneur-image-texte img{
+    border-radius: 8px;
+    object-fit: cover;
+}
+

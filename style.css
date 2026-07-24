@@ -1,0 +1,150 @@
+
+.ID{
+color: pink;
+}
+.one{
+    color:violet;
+}
+
+.nav{
+    list-style-type: none;
+    display: flex;
+    gap: 60px;
+    justify-content: space-evenly;
+    background-color: rgb(233, 255, 213);
+    padding: 20px;
+    text-decoration: none;
+}
+
+.ID{
+    color: papayawhip;
+}
+.DP{
+    padding: 12px 20px;
+}
+
+.image{
+    border: 10px;
+    
+}
+.divemain{
+    display: flex;
+    padding-bottom: 9px;
+    border: 50px;
+    border-color: beige;
+    background-color:beige;
+    padding: 12px 20px;
+}
+.services{
+    display: flex;
+    background-color: beige;
+    padding-bottom: 9px;
+    border-color: beige;
+    padding: 20px;
+    border: 2px solid;
+    margin: 20px 0;
+    box-shadow: 2px;
+}
+.ref{
+   padding-top: 10px; 
+}
+.student{
+display: flex;
+padding-bottom: 9px;
+background-color: beige;
+border-color: beige;
+padding: 20px;
+border: solid;
+}
+.static{
+    border: 2px solid;
+    display: flex;
+    background-color: beige;
+    border-color: beige;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 2px;
+    border: solid;
+
+}
+.cta{
+    background-color: beige;
+    border: solid;
+}
+
+.about{
+   background-color:papayawhip; 
+   padding: 70px;
+   text-align: center;
+   padding: 40px 20px;
+   font-size: Arial,sans-serif;
+}
+.about h1{
+    
+    color: black;
+    margin-bottom: 20px;
+    font-size: larger;
+    text-decoration: underline;
+
+}
+.about P{
+    font-size: 2rem;
+    color: black;
+    margin-bottom: 20px;
+}
+
+
+.contact {
+    background: #ffe6f0;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact h1 {
+    color: hotpink;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.contact p {
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: auto;
+
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.contact-form textarea {
+    height: 150px;
+    resize: none;
+}
+
+.contact-form button {
+    background: hotpink;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.contact-form button:hover {
+    background: deeppink;
+}
+
