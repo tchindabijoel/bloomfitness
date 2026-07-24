@@ -1,0 +1,120 @@
+/* *{ */
+    width: 100%;
+    height: 0px;
+    lenghts: 0px;
+}
+/*.monn{
+ display: flex;
+ background-color: ;
+ 
+}
+.test{
+    background-color: pink;
+    color: white;
+    font-size: 12px;
+    padding: 30px;
+    border: none;  }
+    .img{
+        ;
+    }
+    .tik{
+       flex-direction: ;
+       text-decoration-color: black;
+    }
+/* .heading{ */
+  /* display: flex;   */
+
+  *{
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+  }
+
+  .tik{
+    
+    border-radius: 50px;
+    border: size 20px; 
+     padding-top: 7%; 
+     padding-bottom:7%;
+     border: lightcyan;
+     width: auto;
+     background-color: lightpink;
+     height: auto; 
+     list-style: none;
+    }
+     
+     
+     
+    .tik li {
+    font-size: 18px;
+    margin-bottom: 10px;
+ }
+
+.tik li::before {
+    content: "✔";/*remove the dotes*/
+    color: #ff4fa3;
+    margin-right: 10px;
+    
+
+      }
+   .right {
+    border: solid lightgray;
+    /* border-width: 100%; */
+    background-color: lightgrey;
+    /* width: 800px; */
+    /* height: 200px; */
+   } 
+   .img1{
+    width: 500px;
+    height: 600px;
+   }  
+    .stuc{
+        color: #ff4fa3;
+    }
+    .stuc p{
+        color: lightpink;
+    }
+    
+  
+  .photo{
+    display: flex;/*h2 also*/
+    gap: 200px;
+    }
+    .colo{
+        color: deeppink;
+        text-align: center;
+    }
+/*Barre de nvigation*/
+   .doron{
+     display: flex;
+     justify-content: space-between;
+     text-align: center;
+     background-color: lightpink;
+      padding: 15px 50px;
+      list-style: none;
+    }
+    .ull{
+        display: grid;
+        grid-template-areas:"lonn lonn"
+        "main main" ;
+        grid-template-columns: 6fr 6fr 6fr;
+        background-color: pink;
+         }
+         .cool{
+            color: #ff4fa3
+         }
+    img{
+        width: 200px; 
+        height: 200px;
+    }
+    .real{
+        display: flex;
+        gap: 50px;
+        background-color: pink;
+    }
+    .quenn{
+        color: lightslategray;
+        font-size: x-large ;
+        
+    }
